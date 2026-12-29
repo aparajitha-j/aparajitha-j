@@ -1,54 +1,49 @@
-# 👋 Hey, I'm Aparajitha J!
+# Hey, I'm Aparajitha J 👋
 
-### Building AI-Powered Solutions 🚀
+### I turn ideas into AI-powered applications. 🚀
 
-🎓 B.Tech IT Student | Chennai, India
+🎓 B.Tech IT Student · Chennai, India
 
-Interested in **Applied AI, Local LLMs, NLP & ML for Security**. Learning, experimenting and building practical applications.
+Exploring **Applied AI, Local LLMs, NLP and ML for Security** through hands-on projects and experimentation.
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [Hugging Face](YOUR_HUGGINGFACE_URL) · [Email](mailto\:YOUR_EMAIL)
-
----
-
-## 🚀 Featured Projects
-
-| Project             | Description                                          |
-| ------------------- | ---------------------------------------------------- |
-| 🔐 **NetSentry AI** | AI-assisted VPN security analyzer.                   |
-| 🖨️ **XeroxAI**     | Local-first document automation for print shops.     |
-| 🌾 **RuralAI**      | Bilingual government welfare scheme guide.           |
-| 🏙️ **JanSetu**     | Voice and photo-based neighbourhood issue reporting. |
-| 🔊 **SonicPulse**   | Urban noise classification and heatmap.              |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL) 
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 ---
 
-## 🛠️ Tech Stack
+### ✦ What I've Been Building
 
-**Languages:** Python · JavaScript · TypeScript
-
-**AI / ML:** Scikit-learn · XGBoost · Ollama · Gemma 2 · BM25 · TF-IDF
-
-**Tools:** OpenCV · ReportLab · Scapy · DPKT
-
-**Databases:** SQLite · MySQL
-
----
-
-## 🔬 Exploring
-
-- 🧠 Reinforcement Learning – Workshop experimentation
-- 🔐 Cryptography – Shamir's Secret Sharing
-- 📡 AI for 6G – NVIDIA Sionna & AI Aerial
-- 🤖 Local LLMs & Applied NLP
+| Project | What it does |
+|:--|:--|
+| 🔐 [**NetSentry AI**](YOUR_NETSENTRY_REPO) | AI-assisted VPN security analysis |
+| 🖨️ [**XeroxAI**](YOUR_XEROXAI_REPO) | Local-first document automation |
+| 🌾 [**RuralAI**](YOUR_RURALAI_REPO) | Bilingual government scheme guide |
+| 🏙️ [**JanSetu**](YOUR_JANSETU_REPO) | Community issue reporting with maps |
+| 🔊 [**SonicPulse**](YOUR_SONICPULSE_REPO) | Urban noise classification and heatmaps |
 
 ---
 
-## 📊 GitHub Activity
+### ✦ My Tech Stack
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+**Languages**  
+Python · JavaScript · TypeScript
+
+**AI & Machine Learning**  
+Scikit-learn · XGBoost · Ollama · Gemma 2 · BM25 · TF-IDF
+
+**Tools & Databases**  
+OpenCV · ReportLab · Scapy · DPKT · SQLite · MySQL
 
 ---
 
-\<p align="center">
-&#x20; \<i>Keep Learning. Keep Building. 💜\</i>
-\</p>
+### ✦ Currently Exploring
+
+- 🤖 Local LLMs and Applied NLP
+- 🧠 Reinforcement Learning through hands-on experimentation
+- 📡 AI for 6G – NVIDIA Sionna and AI Aerial
+
+---
+
+<p align="center">
+  <i>Curious mind. Practical builds. Continuous learning. 💜</i>
+</p>
