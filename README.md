@@ -5,7 +5,7 @@
 
 Exploring **Applied AI, Local LLMs, NLP, and ML for Security** through hands-on builds and experimentation.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aparajitha-jaisankar/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aparajithajaisankar4@gmail.com)
 
 ---
